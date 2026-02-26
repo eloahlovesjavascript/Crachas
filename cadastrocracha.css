@@ -1,0 +1,175 @@
+
+:root {
+ --fundo: rgba(184, 202, 206);
+ --container: rgba(252, 241, 237);
+ --titulo: rgba(109, 124, 131);
+ --hover: rgba(161, 166, 146);
+ --botao: rgba(174, 178, 151);
+ --dados: rgb(255, 255, 255);
+ --borda: rgba(225, 212, 193);
+ --requisições: rgb(97, 68, 51);
+ --sombra: rgb(140, 119, 83);
+}
+
+
+
+
+body {
+     justify-content:center;
+    padding-top: 400px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--fundo);
+    font-family:Arial, Helvetica, sans-serif;
+    color: var(--requisições);
+}
+
+
+
+
+label{
+    display: none;
+    position: absolute;
+}
+
+
+
+
+.containercadastro {
+    display: flex;
+    gap: 200px;
+    background-color: var(--container);
+     border-radius: 20px;
+    padding: 24px;
+    width: 700px;
+}
+
+
+
+
+.dadosindividuais {
+display: flex;
+flex-direction: column;
+gap: 6px;
+ 
+}
+
+
+
+
+#nome {
+font-size: 16px;
+background-color: var(--dados);
+border-left: var(--borda);
+border-left-width: 0.6ch;
+border-top-width: 0ch;
+border-right-width: 0ch;
+border-bottom-width: 0ch;
+border-style: solid;
+border-radius: 6px;
+width:200px;
+padding-top: 8px;
+padding-bottom: 12px;
+}
+
+
+
+
+#cargo {
+font-size: 16px;
+background-color: var(--dados);
+border-left: var(--borda);
+border-left-width: 0.6ch;
+border-top-width: 0ch;
+border-right-width: 0ch;
+border-bottom-width: 0ch;
+border-style: solid;
+border-radius: 6px;
+width: 200px;
+padding-top: 8px;
+padding-bottom: 12px;
+}
+
+
+
+
+
+
+.areaprofissional {
+    font-size: 16px;
+  background-color: var(--dados);
+border-left: var(--borda);
+border-left-width: 0.6ch;
+border-top-width: 0ch;
+border-right-width: 0ch;
+border-bottom-width: 0ch;
+border-style: solid;
+border-radius: 6px;
+width: 209px;
+padding-top: 8px;
+padding-bottom: 12px;
+}
+
+
+.geracaodecracha{
+text-align: center;
+background-color: white;
+border-radius: 20px;
+border-style: solid;
+border-width: 3px;
+ box-shadow: 8px 8px 0 var(--sombra);
+width: 250px;
+height: 350px;
+border-color: var(--borda);
+}
+
+
+.nomecracha,
+.cargocracha,
+.departamento{
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+}
+
+
+.departamento{
+font-weight: bold;
+}
+
+
+.botaofinalizar{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    padding-top: 16px;
+}
+
+
+
+
+#finalizar{
+    width: 209px;
+    height: 50px;
+    background-color: var(--botao);
+    border-width: 0ch;
+    border-radius: 6px;
+   font-size: 18px;
+   color: var(--dados);
+     box-shadow:  3px 4px 0 var(--borda);
+}
+
+
+
+
+#finalizar:hover{
+background-color: var(--hover)
+}
+
+
+
+
+
+
+
